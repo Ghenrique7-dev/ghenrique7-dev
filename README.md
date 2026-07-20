@@ -1,6 +1,6 @@
 # Olá, eu sou o Guilherme Henrique
 
-Estudante do curso Técnico em Informática para Internet Integrado ao Ensino Médio no IFMT - Campus Várzea Grande. Desenvolvendo projetos focados em desenvolvimento web e lógica de programação.
+Estudante do curso Técnico em Informática para Internet Integrado ao Ensino Médio no IFMT - Campus Várzea Grande. 
 
 ## Tecnologias e Ferramentas em Estudo
 - **Front-End:** HTML5, CSS3, JavaScript
