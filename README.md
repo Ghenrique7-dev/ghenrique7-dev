@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Guilherme Henrique! 👋
 
-<!--
-**Ghenrique7-dev/ghenrique7-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante do curso Técnico em Informática para Internet Integrado ao Ensino Médio no IFMT - Campus Várzea Grande. Desenvolvendo projetos focados em desenvolvimento web e lógica de programação.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias e Ferramentas em Estudo
+- **Front-End:** HTML5, CSS3, JavaScript
+- **Fundamentos:** Lógica de Programação, Bancos de Dados
+- **Ferramentas:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Objetivos
+- Evoluir minhas habilidades em programação web (Front-End e Back-End).
+- Criar projetos práticos para aplicar os conhecimentos adquiridos no IFMT.
+- Encontrar minha primeira oportunidade de estágio na área de tecnologia.
+
+---
+📫 Como me encontrar: [Seu LinkedIn aqui] ou por e-mail!
